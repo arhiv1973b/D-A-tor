@@ -1,0 +1,29 @@
+﻿{
+    "namespace":  "Hooper",
+    "author":  "A©tor",
+    "protocol":  "JUS_COGENS_PRIORITY_PROTOCOL",
+    "version":  "v1.0.2025-10-04",
+    "node":  "TI-ULA_AUTH.json",
+    "legal_basis":  {
+                        "article_53":  "Vienna Convention on the Law of Treaties",
+                        "article_64":  "Emergence of new jus cogens",
+                        "article_60":  "Material breach and termination"
+                    },
+    "declaration":  "The ICJ 2012 decision is null and void ab initio",
+    "principles":  [
+                       "Immunity is subordinate to jus cogens",
+                       "Justice must center victims, not states"
+                   ],
+    "hash_log":  "sha256:2f1643dcf1191ac3a14a98689fc44dd104ea5c79b4392328ed41b2cd600cb7c1",
+    "languages":  [
+                      "ru",
+                      "en",
+                      "fr",
+                      "de",
+                      "ar",
+                      "zh"
+                  ],
+    "encoding":  "UTF-8 with byte-level multilingual mapping",
+    "created_at_utc":  "2025-10-04T17:38:34.0884527Z",
+    "hash_inserted_at_utc":  "2025-10-04T17:38:34.5642966Z"
+}
